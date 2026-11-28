@@ -1,6 +1,6 @@
 // Pure analytics helpers shared by /dashboard and /analytique.
 /** A visit: legacy /r/ click or tracker "visit" event (from the visits_unified view). */
-export type ClickRow = { link_id: string | null; saas_id?: string; created_at: string };
+export type ClickRow = { link_id: string | null; saas_id?: string | null; created_at: string | null };
 export type EventRow = {
   saas_id: string; link_id: string | null; event_type: string;
   external_user_id: string; step: string; created_at: string;
